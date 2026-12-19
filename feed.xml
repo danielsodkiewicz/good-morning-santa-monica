@@ -31,6 +31,7 @@ Sources: weather https://weather.com/us/ca/city/santa-monica/tenday ; earthquake
       <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-saturday-december-19-2026-12-19.mp3" length="3252068" type="audio/mpeg"/>
       <guid isPermaLink="false">ep-ce261406-1103-47d2-baa1-ad138adbbdbc</guid>
       <pubDate>Sat, 19 Dec 2026 15:41:00 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
       <itunes:duration>03:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
