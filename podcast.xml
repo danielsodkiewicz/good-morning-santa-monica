@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Good Morning, Santa Monica</title>
+    <link>https://muse.ai/podcasts/feed/1393414487192595/fd44d546-7c3c-4318-9bac-bc6653dfe486</link>
+    <language>en-us</language>
+    <description>A short daily morning brief for Santa Monica, California: today's weather and the next few days, local happenings, earthquakes, road closures, and free or low-key events and meetups worth checking out. New episode every morning around 7 AM Pacific, about three minutes.</description>
+    <itunes:author>Santa Monica Morning Crew</itunes:author>
+    <itunes:summary>A short daily morning brief for Santa Monica, California: weather, local happenings, earthquakes, road closures, and free or low-key events and meetups. About three minutes, every morning around 7 AM Pacific.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Places &amp; Travel"/>
+    </itunes:category>
+    <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
+    <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Good Morning, Santa Monica — Saturday, December 19</title>
+      <description>Saturday, December 19, 2026. Sunny and warm today, rain likely Sunday night, a magnitude 3.6 earthquake near Simi Valley overnight, and free weekend events around Santa Monica.
+
+Events and meetups mentioned:
+- Chez Jay Classic Car Meet and Holiday Toy Drive — Sat Dec 19, 10 AM to 2 PM, 1657 Ocean Ave. Free; bring a new unwrapped toy. https://chezjay.com/happenings/classic-car-meet-and-toy-drive-2026
+- SMC Holiday Art Sale — Dec 18 to 20, Corsair Gym, 1900 Pico Blvd. Free admission and parking. https://www.smdp.com/smcs-28th-annual-holiday-art-sale-set-for-dec-18-20/
+- Sounds of Santa Monica: Holiday Edition — Dec 18 to 21, 12 PM to 3 PM, Santa Monica Place Center Plaza. Free live holiday music. https://www.santamonicaplace.com/holidays
+- Main Street Farmers Market — Sundays 8:30 AM to 1:30 PM, 2640 Main St. https://www.santamonica.gov/places/farmers-markets/main-street-farmers-market
+- A Walk Through Pier History — Sundays 10 AM, Santa Monica Pier. Free. http://sidequestevents.ai/events/santa-monica/2026-12-20
+
+Sources: weather https://weather.com/us/ca/city/santa-monica/tenday ; earthquake https://www.foxweather.com/weather-news/magnitude-3-6-earthquake-shakes-ventura-county-los-angeles.amp</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-saturday-december-19-2026-12-19.mp3" length="3252068" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-ce261406-1103-47d2-baa1-ad138adbbdbc</guid>
+      <pubDate>Sat, 19 Dec 2026 15:41:00 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
