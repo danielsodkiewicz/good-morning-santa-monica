@@ -17,6 +17,26 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Sunday, December 20</title>
+      <description>Sunday, December 20, 2026. Mostly cloudy and mild today with rain late tonight, a windy cooler Monday, a quiet night for earthquakes, and free Sunday events around Santa Monica.
+
+Events and meetups mentioned:
+- Main Street Farmers Market — Sun Dec 20, 8:30 AM to 1:30 PM, 2640 Main St. Free. https://www.santamonica.gov/places/farmers-markets/main-street-farmers-market
+- SMC Holiday Art Sale — Sun Dec 20, 10 AM to 5 PM, Corsair Gym, 1900 Pico Blvd. Free admission and parking. https://www.smdp.com/smcs-28th-annual-holiday-art-sale-set-for-dec-18-20/
+- Sounds of Santa Monica: Holiday Edition — Sun Dec 20, 12 PM to 3 PM, Santa Monica Place Center Plaza. Free. https://www.santamonicaplace.com/holidays
+- Beach Belles — Sun Dec 20, hourly 3 PM to 6 PM, Santa Monica Place. Free. https://www.santamonicaplace.com/holidays
+- Ornament Photo Booth &amp; Santa Postcards — Sun Dec 20, 3 PM to 7 PM, Third Street Promenade. Free while supplies last. https://www.santamonica.gov/blog/enjoy-a-magical-holiday-season-in-santa-monica
+- Holiday Carolers — Mon Dec 21, 3 PM to 5:30 PM, Santa Monica Place. Free. https://www.santamonicaplace.com/holidays
+
+Sources: weather https://weather.com/us/california/city/santa-monica/tenday ; earthquakes https://monitorworld.app/live/earthquakes/los-angeles ; city closure https://santamonicawave.com/articles/santa-monica-closes-city-hall-libraries-for-holiday-break-mxg2iofc ; safe parking https://lathisweekend.com/news/santa-monica-approves-safe-parking-lot-vehicle-ban ; roads https://www.malibucity.org/AlertCenter.aspx?CID=Traffic-Advisories-3</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-sunday-december-20-2026-12-20.mp3" length="3397220" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-8ae544cf-c402-4cb2-9397-072913e28e2f</guid>
+      <pubDate>Sun, 20 Dec 2026 13:09:00 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Saturday, December 19</title>
       <description>Saturday, December 19, 2026. Sunny and warm today, rain likely Sunday night, a magnitude 3.6 earthquake near Simi Valley overnight, and free weekend events around Santa Monica.
 
