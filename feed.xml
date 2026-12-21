@@ -4,9 +4,9 @@
     <title>Good Morning, Santa Monica</title>
     <link>https://danielsodkiewicz.github.io/good-morning-santa-monica/</link>
     <language>en-us</language>
-    <description>A short daily morning brief for Santa Monica, California: today's weather and the next few days, local happenings, earthquakes, road closures, and free or low-key events and meetups worth checking out. New episode every morning around 7 AM Pacific, about three minutes.</description>
+    <description>Start your day knowing your city. Every morning around 6 AM, a quick three minute brief on Santa Monica weather, local news, development, new restaurants and retailers, events worth checking out, and what locals are talking about.</description>
     <itunes:author>Santa Monica Morning Crew</itunes:author>
-    <itunes:summary>A short daily morning brief for Santa Monica, California: weather, local happenings, earthquakes, road closures, and free or low-key events and meetups. About three minutes, every morning around 7 AM Pacific.</itunes:summary>
+    <itunes:summary>Start your day knowing your city. Every morning around 6 AM, a quick three minute brief on Santa Monica weather, local news, development, new restaurants and retailers, events worth checking out, and what locals are talking about.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
