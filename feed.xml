@@ -17,6 +17,23 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Thursday, December 24</title>
+      <description>Thursday, December 24, 2026. A mostly sunny Christmas Eve with a high near 64, more state funding sought for the future airport park, a new immersive museum downtown, and free Marina Lights tonight.
+
+Events and meetups mentioned:
+- Arte Museum Los Angeles — Thu Dec 24, 10 AM to 9 PM, Santa Monica Place Level 3, 395 Santa Monica Place. Adults from $45, California resident discount, lobby free. https://www.santamonica.com/event/arte-museum-los-angeles-grand-opening
+- Swiss Winter Village — Thu Dec 24, 11 AM to 6 PM, Event Deck, Santa Monica Pier, 200 Santa Monica Pier. Tickets from $12.90, children 3 and under free. https://swisswintervillage.com/santa-monica/
+- Marina Lights — Thu Dec 24 and Fri Dec 25, 4 PM to 10 PM, Burton Chace Park, 13650 Mindanao Way, Marina del Rey. Free. https://visitmdr.com/Christmas
+
+Sources: weather https://weather.com/us/california/city/santa-monica/hourbyhour ; airport park funding https://avweb.com/aviation-news/santa-monica-seeks-8m-for-airport-convers/ ; city closures https://www.santamonica.gov/blog/city-facility-and-service-closures-for-dec-21-jan-3-2027 ; Arte Museum https://www.smdp.com/santa-monica-place-offers-christmas-eve-entertainment-for-last-minute-shoppers/</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-thursday-december-24-2026-12-24.mp3" length="3219428" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-1f87800b-97f7-4cc9-90f0-31174d563774</guid>
+      <pubDate>Thu, 24 Dec 2026 13:10:14 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Wednesday, December 23</title>
       <description>Wednesday, December 23, 2026. Sunny with a high near 62, The Galley reopens on Main Street, the Pier Bridge pauses for the holidays, and free farmers market and Beach Belles outings.
 
