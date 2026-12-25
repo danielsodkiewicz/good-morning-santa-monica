@@ -17,6 +17,25 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Friday, December 25</title>
+      <description>Friday, December 25, 2026. A sunny Christmas Day with a high near 66, plus our Friday summary of the week: Unrivaled basketball coming to Barker Hangar, Bergamot Station negotiations, airport park funding, new affordable homes, and weekend ideas.
+
+Events and meetups mentioned:
+- Marina Lights — Fri Dec 25 to Sun Dec 27, 4 PM to 10 PM, Burton Chace Park, 13650 Mindanao Way, Marina del Rey. Free. https://visitmdr.com/Christmas
+- Frost on 5th Ice Rink — Fri Dec 25 to Sun Dec 27, noon to 10 PM, 1324 5th St at Arizona Ave. $22 for a one-hour session including skate rental, plus tax. https://www.downtownsm.com/holiday-happenings
+- Swiss Winter Village — Fri Dec 25, 3 PM to 9 PM, and Sat Dec 26 to Sun Dec 27, 11 AM to 10 PM, Event Deck, Santa Monica Pier, 200 Santa Monica Pier. Tickets from $12.90, children 3 and under free. https://swisswintervillage.com/santa-monica/
+- Arte Museum Los Angeles — Fri Dec 25 to Sun Dec 27, Santa Monica Place Level 3, 395 Santa Monica Place. Adults from $45, California residents $10 off with ID, lobby free. https://www.santamonica.com/event/arte-museum-los-angeles-grand-opening
+- Main Street Farmers Market — Sun Dec 27, 8:30 AM to 1:30 PM, 2640 Main St. Free to attend. Note: both Saturday markets are closed Sat Dec 26. https://www.santamonica.gov/places/farmers-markets/main-street-farmers-market
+
+Sources: weather https://weather.com/us/california/city/santa-monica/hourbyhour ; Unrivaled https://www.santamonica.gov/press/2026/12/16/unrivaled-the-city-of-santa-monica-announce-relocation-of-league-headquarters-to-santa-monica-s-barker-hangar ; Bergamot Station https://www.santamonica.gov/the-future-of-bergamot-station ; airport park funding https://avweb.com/aviation-news/santa-monica-seeks-8m-for-airport-convers/ ; Ollie Apartments https://santamonicanext.org/2026/12/construction-starts-this-week-on-the-ollie-apartments-48-affordable-homes-on-city-land-at-1217-euclid/ ; Arte Museum https://surfsantamonica.com/ssm_site/the_lookout/news/News-2026/December-2026/12_17_2026_Immersive_Museum_Opens_at_Santa_Monica_Place.html ; The Galley https://santamonicasun.com/food-drink/the-galley-reopen-december-22/ ; city closures https://www.santamonica.gov/blog/city-facility-and-service-closures-for-dec-21-jan-3-2027</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-friday-december-25-2026-12-25.mp3" length="7979108" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9551c287-8cc1-4c5c-bc31-62c2b0ff8dde</guid>
+      <pubDate>Fri, 25 Dec 2026 13:10:12 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>08:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Thursday, December 24</title>
       <description>Thursday, December 24, 2026. A mostly sunny Christmas Eve with a high near 64, more state funding sought for the future airport park, a new immersive museum downtown, and free Marina Lights tonight.
 
