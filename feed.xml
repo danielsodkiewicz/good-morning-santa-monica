@@ -17,6 +17,23 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Saturday, December 26</title>
+      <description>Saturday, December 26, 2026. Sunny with a high near 69, a full Pacific Coast Highway closure north of Malibu after a Christmas Eve landslide, a new owner for The Park Santa Monica, and a dispute over the Samoshel shelter plan.
+
+Events and meetups mentioned:
+- Paper Moon with The Monk and the Fish — Sat Dec 26, 2 PM, Aero Theatre, 1328 Montana Avenue, Santa Monica. $17 general admission. https://www.americancinematheque.com/now-showing/paper-moon-12-26-2026/
+- Marina Lights — Sat Dec 26, 4 PM to 10 PM, Burton Chace Park, 13650 Mindanao Way, Marina del Rey. Free. https://visitmdr.com/Christmas
+- Santa Monica Airport Antique and Vintage Market — Sun Dec 27, 7 AM to 3 PM, Santa Monica Airport Interim Open Space, 3233 Donald Douglas Loop S, Santa Monica. $5 admission, free parking. http://santamonicaairportantiquemarket.com/
+
+Sources: weather https://weather.com/california/city/santa-monica/hourbyhour ; PCH closure https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-pch-full-closure-sycamore-canyon-landslide-122526 ; The Park Santa Monica https://www.smdp.com/torchlight-venture-takes-over-the-park-apartments-after-245-million-loan-deal/ ; Samoshel https://theunitedreport.com/article/daily-20261225-santa-monica-bell-shelter-transition ; farmers markets https://www.santamonica.gov/blog/city-facility-and-service-closures-for-dec-21-jan-3-2027</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-saturday-december-26-2026-12-26.mp3" length="3696740" type="audio/mpeg"/>
+      <guid isPermaLink="false">45e84e51-0e92-469f-8a03-fa5b998be3c3</guid>
+      <pubDate>Sat, 26 Dec 2026 13:09:35 GMT</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Friday, December 25</title>
       <description>Friday, December 25, 2026. A sunny Christmas Day with a high near 66, plus our Friday summary of the week: Unrivaled basketball coming to Barker Hangar, Bergamot Station negotiations, airport park funding, new affordable homes, and weekend ideas.
 
