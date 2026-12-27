@@ -17,6 +17,23 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Sunday, December 27</title>
+      <description>Sunday, December 27, 2026. A sunny day with a high near 72, a wetter storm pattern later in the week, new council meeting rules in the works, Google plans in Playa Vista, free holiday tree pickup, and Pacific Coast Highway still closed north of Malibu.
+
+Events and meetups mentioned:
+- Main Street Farmers Market - Sun Dec 27, 8:30 AM to 1:30 PM, 2640 Main St, Santa Monica. Free. https://www.santamonica.gov/places/farmers-markets/main-street-farmers-market
+- Kenwer Drones Tech Meetup - Sun Dec 27, 2 PM to 4 PM, Kavahana, 306 Pico Blvd, Santa Monica. Free. http://calendar.tech/events/b611f112-3db4-4582-a8c0-2bc302fc258a
+- Pacific Wheel Holiday Light Show - Sun Dec 27 to Wed Dec 30, about sunset to midnight, Pacific Park, 380 Santa Monica Pier. Free to view. https://www.smdp.com/pacific-parks-ferris-wheel-lights-up-santa-monica-pier-for-the-holidays/
+
+Sources: weather https://weather.com/california/city/santa-monica/hourbyhour ; storm outlook https://forecastquant.com/news/new-years-eve-forecast-pasadena-97-percent-rain-times-square-dry/ ; council meeting rules https://www.smdp.com/santa-monica-council-takes-another-run-at-taming-late-night-meetings/ ; Google Playa Vista https://la.urbanize.city/post/google-plans-268000sf-development-5905-campus-center-dr-playa-vista ; holiday tree collection https://www.santamonica.gov/events/48rt0s5dw73gz2v3f8bm9bttc1/202612260700 ; Los Angeles speed cameras https://blog.photoenforced.com/2026/12/la-speed-camera-tickets-fines-locations.html ; Pacific Coast Highway closure https://watchers.news/2026/12/27/pacific-coast-highway-closed-indefinitely-after-landslide-buries-all-lanes-near-malibu-california/</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-sunday-december-27-2026-12-27.mp3" length="3783140" type="audio/mpeg"/>
+      <guid isPermaLink="false">f91ba964-d65e-4e8c-ad4c-f417b159b7f1</guid>
+      <pubDate>Sun, 27 Dec 2026 13:10:25 +0000</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Saturday, December 26</title>
       <description>Saturday, December 26, 2026. Sunny with a high near 69, a full Pacific Coast Highway closure north of Malibu after a Christmas Eve landslide, a new owner for The Park Santa Monica, and a dispute over the Samoshel shelter plan.
 
