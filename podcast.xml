@@ -17,6 +17,22 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Monday, December 28</title>
+      <description>Monday, December 28, 2026. Mostly cloudy with a high near 71 and rain likely late tonight, a bigger Stanford Street housing proposal, wider attention on the Samoshel wind-down, free Metro rides on New Year's Eve, and Pacific Coast Highway still closed north of Malibu.
+
+Events and meetups mentioned:
+- Frost on Fifth Ice Rink - Mon Dec 28, 3 PM to 10 PM, 1324 5th St at Arizona Ave, Santa Monica. $22 for a one-hour session with skate rental. https://www.downtownsm.com/holiday-happenings
+- All-Star Jam Session Benefit at Harvelle's - Mon Dec 28, doors 8 PM, music 9:30 PM, 1432 4th St, Santa Monica. 21 and over, two-drink minimum, check link for tickets. https://santamonica.harvelles.com/events
+
+Sources: weather https://weather.com/us/california/city/santa-monica/hourbyhour ; Stanford Street housing https://la.urbanize.city/post/eight-story-137-unit-apartment-building-planned-1637-stanford-st-santa-monica ; Samoshel https://nypost.com/2026/12/26/us-news/santa-monica-to-close-only-homeless-shelter-relocate-residents-22-miles-away/ ; Metro free New Year's Eve rides https://thesource.metro.net/ride-metro-for-free-on-christmas-eve-and-new-years-eve/ ; Pacific Coast Highway closure https://weather.com/2026/12/26/news/weather/pacific-coast-highway-shut-down-indefinitely-after-landslide</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-monday-december-28-2026-12-28.mp3" length="2935268" type="audio/mpeg"/>
+      <guid isPermaLink="false">d6b5eaa7-c451-4166-8c97-28f0509d99e2</guid>
+      <pubDate>Mon, 28 Dec 2026 13:10:45 +0000</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Sunday, December 27</title>
       <description>Sunday, December 27, 2026. A sunny day with a high near 72, a wetter storm pattern later in the week, new council meeting rules in the works, Google plans in Playa Vista, free holiday tree pickup, and Pacific Coast Highway still closed north of Malibu.
 
