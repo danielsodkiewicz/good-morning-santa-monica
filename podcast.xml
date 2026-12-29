@@ -17,6 +17,23 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Tuesday, December 29</title>
+      <description>Tuesday, December 29, 2026. Cloudy with a high near 62 and rain late tonight ahead of a multi-day atmospheric river, a small overnight earthquake offshore near Hermosa Beach, Broadway's record-setting protected bikeway, and Pacific Coast Highway still closed north of Malibu.
+
+Events and meetups mentioned:
+- The No Chasers at Harvelle's - Tue Dec 29, doors 8 PM, music 9:30 PM, 1432 4th St, Santa Monica. 21 and over, two-drink minimum, check link for tickets. https://santamonica.harvelles.com/events
+- Wednesday Farmers Market - Wed Dec 30, 8 AM to 1 PM, Arizona Ave, Santa Monica. Free. https://www.santamonica.gov/categories/programs/farmers-market
+- 2001: A Space Odyssey in 70mm - Wed Dec 30, 7:30 PM, Aero Theatre, 1328 Montana Ave, Santa Monica. $19 general admission, $14 members. https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/
+
+Sources: weather https://weather.com/california/city/santa-monica/hourbyhour ; storm https://www.smdp.com/prolonged-atmospheric-river-to-soak-santa-monica-through-new-years-day/ ; earthquake https://forecastquant.com/news/hermosa-beach-m3-1-earthquake-190-felt-reports-south-bay-los-angeles-dec-29/ ; Broadway bikeway https://www.thecanyonnews.com/santa-monicas-broadway-protected-bikeway-increases-length/ ; Pacific Coast Highway closure https://malibudispatch.com/malibu-news/pch-closed-landslide-sycamore-canyon-las-posas-point-mugu</description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-tuesday-december-29-2026-12-29.mp3" length="3014372" type="audio/mpeg"/>
+      <guid isPermaLink="false">e742356b-5da5-411d-a1b0-afa3b1aaab19</guid>
+      <pubDate>Tue, 29 Dec 2026 13:10:07 +0000</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Monday, December 28</title>
       <description>Monday, December 28, 2026. Mostly cloudy with a high near 71 and rain likely late tonight, a bigger Stanford Street housing proposal, wider attention on the Samoshel wind-down, free Metro rides on New Year's Eve, and Pacific Coast Highway still closed north of Malibu.
 
