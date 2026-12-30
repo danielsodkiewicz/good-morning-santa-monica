@@ -17,6 +17,42 @@
     <itunes:image href="https://danielsodkiewicz.github.io/good-morning-santa-monica/cover-v2.jpg"/>
     <atom:link href="https://danielsodkiewicz.github.io/good-morning-santa-monica/podcast.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Good Morning, Santa Monica — Wednesday, December 30</title>
+      <description><![CDATA[Wednesday, December 30, 2026. Rain today with a high near 63, a flood watch from tonight through early Saturday, evacuation warnings below the Palisades burn scar from 6 PM, the Marina del Rey New Year's Eve fireworks canceled, and police searching for a suspect after two fishermen were attacked on the Santa Monica Pier.
+
+Events and meetups mentioned:
+
+Wednesday Farmers Market - Wed Dec 30, 8 AM to 1 PM, Arizona Ave, Santa Monica. Free.
+
+https://www.santamonica.gov/categories/programs/farmers-market
+
+2001: A Space Odyssey in 70mm - Wed Dec 30, 7:30 PM, Aero Theatre, 1328 Montana Ave, Santa Monica. $19 general admission, $14 members.
+
+https://www.americancinematheque.com/now-showing/2001-a-space-odyssey-in-70mm-12-30-2026/
+
+Santa Monica Playhouse New Year's Eve Musical Revue - Thu Dec 31, 7 PM and 10:30 PM, 1211 4th St, Santa Monica. $49.50 adults early show, $59.50 adults late show.
+
+https://www.funwithkidsinla.com/event-details/annual-all-new-santa-monica-playhouse-new-years-eve-musical-revue-2026-12-31-19-00
+
+Sources:
+
+Weather: https://weather.com/us/california/city/santa-monica/hourbyhour
+
+Evacuation warnings and flood watch: https://www.smdp.com/sheriff-tells-palisades-burn-scar-residents-to-get-ready-as-storm-nears/
+
+Marina del Rey fireworks canceled: https://content.govdelivery.com/accounts/CALACOUNTY/bulletins/437ff24
+
+Pier attack: https://www.milwaukeedailynews.com/stories/2-fishermen-attacked-with-metal-pipe-on-santa-monica-pier,2390615
+
+Pacific Coast Highway closure and travel advice: https://dot.ca.gov/caltrans-near-me/district-7/district-7-news/d7-caltrans-limit-travel-southern-ca-flood-watch-122926]]></description>
+      <enclosure url="https://danielsodkiewicz.github.io/good-morning-santa-monica/episodes/good-morning-santa-monica-wednesday-december-30-2026-12-30.mp3" length="3586532" type="audio/mpeg"/>
+      <guid isPermaLink="false">5e5bec3c-4862-407c-b374-c1b6fa42c77c</guid>
+      <pubDate>Wed, 30 Dec 2026 13:09:39 +0000</pubDate>
+      <itunes:author>Santa Monica Morning Crew</itunes:author>
+      <itunes:duration>03:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Good Morning, Santa Monica — Tuesday, December 29</title>
       <description>Tuesday, December 29, 2026. Cloudy with a high near 62 and rain late tonight ahead of a multi-day atmospheric river, a small overnight earthquake offshore near Hermosa Beach, Broadway's record-setting protected bikeway, and Pacific Coast Highway still closed north of Malibu.
 
